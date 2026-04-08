@@ -1,0 +1,156 @@
+/* ===== Admin Dashboard ===== */
+
+.dashboard-stats {
+    margin-bottom: var(--space-8);
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.dashboard-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    margin-bottom: var(--space-6);
+}
+
+/* Chart */
+.chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 200px;
+    gap: var(--space-4);
+    padding: var(--space-4) 0;
+}
+
+.chart-bar-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    flex: 1;
+}
+
+.chart-bars {
+    display: flex;
+    gap: 4px;
+    align-items: flex-end;
+    height: 100%;
+}
+
+.chart-bar {
+    width: 20px;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    position: relative;
+    transition: height 0.6s ease-out;
+    min-height: 4px;
+}
+
+.chart-bar-users {
+    background: var(--gradient-card-1);
+}
+
+.chart-bar-sessions {
+    background: var(--gradient-card-2);
+}
+
+.chart-bar-tooltip {
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    color: var(--text-muted);
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+    white-space: nowrap;
+}
+
+.chart-bar:hover .chart-bar-tooltip {
+    opacity: 1;
+}
+
+.chart-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.chart-legend {
+    display: flex;
+    gap: var(--space-6);
+    justify-content: center;
+    margin-top: var(--space-4);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+}
+
+.legend-users {
+    background: var(--accent-blue);
+}
+
+.legend-sessions {
+    background: var(--accent-purple);
+}
+
+/* Categories */
+.category-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.category-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-2);
+}
+
+.category-name {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.category-percent {
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    color: var(--accent-blue);
+}
+
+.category-bar-bg {
+    width: 100%;
+    height: 8px;
+    background: var(--bg-glass-hover);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.category-bar-fill {
+    height: 100%;
+    background: var(--gradient-card-1);
+    border-radius: var(--radius-full);
+    transition: width 0.8s ease-out;
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,76 @@
+.counselor-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    opacity: 0;
+}
+
+.counselor-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.counselor-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-full);
+    background: var(--bg-glass-hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    border: 2px solid var(--border-glass-hover);
+}
+
+.counselor-name {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+}
+
+.counselor-title {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.counselor-bio {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+    flex: 1;
+}
+
+.counselor-stats {
+    display: flex;
+    gap: var(--space-6);
+}
+
+.counselor-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.stat-value {
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.counselor-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.counselor-book-btn {
+    margin-top: auto;
+    width: 100%;
+    text-decoration: none;
+}

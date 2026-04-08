@@ -1,0 +1,33 @@
+/* ===== Manage Connections ===== */
+
+.connection-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.connection-stat-card {
+    text-align: center;
+    padding: var(--space-5);
+}
+
+.connection-stat-value {
+    display: block;
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-1);
+}
+
+.connection-stat-label {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .connection-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

@@ -1,0 +1,226 @@
+/* ===== Career Detail ===== */
+
+.breadcrumb {
+    margin-bottom: var(--space-6);
+    opacity: 0;
+}
+
+.breadcrumb a {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+    transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+    color: var(--accent-blue);
+}
+
+.career-detail-hero {
+    display: flex;
+    gap: var(--space-8);
+    align-items: flex-start;
+    margin-bottom: var(--space-10);
+    opacity: 0;
+}
+
+.career-detail-icon {
+    width: 80px;
+    height: 80px;
+    min-width: 80px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.career-detail-badges {
+    display: flex;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+}
+
+.career-detail-title {
+    font-size: var(--font-size-4xl);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-4);
+}
+
+.career-detail-desc {
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+/* Detail Grid */
+.career-detail-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-8);
+}
+
+.career-detail-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.career-detail-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.detail-section {
+    opacity: 0;
+}
+
+.detail-section-title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    margin-bottom: var(--space-6);
+}
+
+/* Skills */
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.skill-tag {
+    padding: var(--space-2) var(--space-4);
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--accent-blue);
+}
+
+/* Resource List */
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.resource-item {
+    padding: var(--space-4);
+    background: var(--bg-glass);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-glass);
+}
+
+.resource-item-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-2);
+}
+
+.resource-read-time {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.resource-item h4 {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+}
+
+.resource-item p {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Sidebar */
+.sidebar-card {
+    opacity: 0;
+}
+
+.sidebar-title {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+    margin-bottom: var(--space-4);
+}
+
+.sidebar-items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.sidebar-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.sidebar-item-label {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+.sidebar-item-value {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.company-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.company-tag {
+    padding: var(--space-2) var(--space-3);
+    background: var(--bg-glass-hover);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.sidebar-counselor {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--border-glass);
+}
+
+.sidebar-counselor:last-of-type {
+    border-bottom: none;
+}
+
+.sidebar-counselor-avatar {
+    font-size: 1.5rem;
+}
+
+.sidebar-counselor-name {
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+}
+
+.sidebar-counselor-title {
+    font-size: var(--font-size-xs);
+    color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+    .career-detail-hero {
+        flex-direction: column;
+    }
+
+    .career-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-detail-title {
+        font-size: var(--font-size-2xl);
+    }
+}
